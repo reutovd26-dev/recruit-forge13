@@ -1,0 +1,1702 @@
+{
+ "objects": [
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Механикус",
+   "n": "Техножрец",
+   "pts": 65,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Механикус",
+   "n": "Скитарий-рейнджер",
+   "pts": 8,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Механикус",
+   "n": "Скитарий-вангард",
+   "pts": 9,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Десантник",
+   "pts": 18,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Интерцессор",
+   "pts": 20,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Штурмовой интерцессор",
+   "pts": 19,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Терминатор",
+   "pts": 35,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Космические Волки",
+   "n": "Капитан Космических Волков",
+   "pts": 85,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Космические Волки",
+   "n": "Волк-страж",
+   "pts": 30,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Тау",
+   "n": "Пилот кризиса",
+   "pts": 30,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Тау",
+   "n": "Огневой воин Тау",
+   "pts": 9,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Тау",
+   "n": "Следопыт Тау",
+   "pts": 10,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Орки",
+   "n": "Орк-бой",
+   "pts": 7,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Орки",
+   "n": "Орк-мастер",
+   "pts": 22,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Астра Милитарум",
+   "n": "Гвардеец Империума",
+   "pts": 6,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Астра Милитарум",
+   "n": "Комиссар",
+   "pts": 25,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Эльдары",
+   "n": "Эльдар-страж",
+   "pts": 11,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Некроны",
+   "n": "Некрон-воин",
+   "pts": 12,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Тираниды",
+   "n": "Тиранид-воин",
+   "pts": 30,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Механикус",
+   "n": "Сервитор",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "profile",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Пилот дредноута",
+   "pts": 40,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Механикус",
+   "n": "Благословение Омниссии",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Механикус",
+   "n": "Наводчик",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Ангелы Смерти",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Железный нимб",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Космические Волки",
+   "n": "Обряды битвы (Аура)",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Клятва момента",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Механикус",
+   "n": "Дух машины",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Тау",
+   "n": "Манёвровый полёт",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Орки",
+   "n": "Waaagh!",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Эльдары",
+   "n": "Психический барьер",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Тираниды",
+   "n": "Регенерация",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Некроны",
+   "n": "Протокол реанимации",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Астра Милитарум",
+   "n": "Расстрел за трусость",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "ability",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Боевой скафандр",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Болтер",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Мастер-крафт болтган",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Болт-пистолет",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Плазма-ган",
+   "pts": 10,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Силовой меч",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Космические Волки",
+   "n": "Реликтовый клинок",
+   "pts": 15,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Двуручный молот",
+   "pts": 15,
+   "two": true,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Штурмовая пушка",
+   "pts": 25,
+   "two": true,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Астра Милитарум",
+   "n": "Лазган",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Астра Милитарум",
+   "n": "Автопушка",
+   "pts": 10,
+   "two": true,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Тяжёлый болтер",
+   "pts": 10,
+   "two": true,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Плазма-пистолет",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Мельта-ган",
+   "pts": 10,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Огнемёт",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Астра Милитарум",
+   "n": "Снайперская винтовка",
+   "pts": 8,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Астра Милитарум",
+   "n": "Ракетная установка",
+   "pts": 15,
+   "two": true,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Орки",
+   "n": "Цепной топор",
+   "pts": 3,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Силовой кулак",
+   "pts": 10,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Громовой молот",
+   "pts": 15,
+   "two": true,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Адептус Астартес",
+   "n": "Молот терминатора",
+   "pts": 12,
+   "two": true,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Тау",
+   "n": "Импульсная винтовка",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Тау",
+   "n": "Ионная винтовка",
+   "pts": 8,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Тау",
+   "n": "Рельсотрон",
+   "pts": 20,
+   "two": true,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Тау",
+   "n": "Бластер кризиса",
+   "pts": 12,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Орки",
+   "n": "Оркская пушка",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Орки",
+   "n": "Чоппа",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Орки",
+   "n": "Дакка-пушка",
+   "pts": 12,
+   "two": true,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Эльдары",
+   "n": "Сюрикен-катапульта",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Некроны",
+   "n": "Гаусс-флайер",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Тираниды",
+   "n": "Когти тиранида",
+   "pts": 0,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "weapon",
+   "k": "",
+   "f": "Механикус",
+   "n": "Серво-рука",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Механикус",
+   "n": "Шлем ауспекс",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Механикус",
+   "n": "Капюшон",
+   "pts": 2,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Астра Милитарум",
+   "n": "Карапакс",
+   "pts": 4,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Адептус Астартес",
+   "n": "Боевые поножи",
+   "pts": 3,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Адептус Астартес",
+   "n": "Наручи астартес",
+   "pts": 3,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Адептус Астартес",
+   "n": "Шлем астартес",
+   "pts": 4,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Адептус Астартес",
+   "n": "Нагрудник астартес",
+   "pts": 6,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Адептус Астартес",
+   "n": "Разведывательный доспех",
+   "pts": 3,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Орки",
+   "n": "Оркская броня",
+   "pts": 3,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Эльдары",
+   "n": "Эльдарская сетка",
+   "pts": 4,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Некроны",
+   "n": "Некронский панцирь",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armor",
+   "f": "Тау",
+   "n": "Карапакс Тау",
+   "pts": 3,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "gear",
+   "f": "Адептус Астартес",
+   "n": "Рефракторное поле",
+   "pts": 10,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "gear",
+   "f": "Адептус Астартес",
+   "n": "Розарий",
+   "pts": 8,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "gear",
+   "f": "Адептус Астартес",
+   "n": "Прыжковый ранец",
+   "pts": 10,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "gear",
+   "f": "Адептус Астартес",
+   "n": "Ауспекс",
+   "pts": 3,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "gear",
+   "f": "Астра Милитарум",
+   "n": "Меди-пак",
+   "pts": 4,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "gear",
+   "f": "Астра Милитарум",
+   "n": "Камуфляжный плащ",
+   "pts": 2,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "cyberlimb",
+   "f": "",
+   "n": "Кибер-рука",
+   "pts": 20,
+   "two": false,
+   "grip": "primary",
+   "limb": "arm",
+   "slots": 2
+  },
+  {
+   "t": "item",
+   "k": "cyberlimb",
+   "f": "",
+   "n": "Тяжёлая кибер-рука",
+   "pts": 28,
+   "two": false,
+   "grip": "primary",
+   "limb": "arm",
+   "slots": 2
+  },
+  {
+   "t": "item",
+   "k": "cyberlimb",
+   "f": "",
+   "n": "Прецизионная кибер-рука",
+   "pts": 24,
+   "two": false,
+   "grip": "primary",
+   "limb": "arm",
+   "slots": 2
+  },
+  {
+   "t": "item",
+   "k": "cyberlimb",
+   "f": "",
+   "n": "Кибер-нога",
+   "pts": 15,
+   "two": false,
+   "grip": "primary",
+   "limb": "leg",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "implant",
+   "f": "Механикус",
+   "n": "Миоусилитель",
+   "pts": 8,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "implant",
+   "f": "Механикус",
+   "n": "Нейроимплант",
+   "pts": 10,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "implant",
+   "f": "Механикус",
+   "n": "Подкожная броня",
+   "pts": 6,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "cyberlimb",
+   "f": "Механикус",
+   "n": "Серво-рука (имплант)",
+   "pts": 12,
+   "two": false,
+   "grip": "servo",
+   "limb": "arm",
+   "slots": 2
+  },
+  {
+   "t": "item",
+   "k": "armormod",
+   "f": "",
+   "n": "Керамитовая пластина",
+   "pts": 3,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "armormod",
+   "f": "",
+   "n": "Герметичные стыки",
+   "pts": 2,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "armormod",
+   "f": "",
+   "n": "Адамантиевая вставка",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "armormod",
+   "f": "",
+   "n": "Реактивная броня",
+   "pts": 4,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "armormod",
+   "f": "",
+   "n": "Камуфляжное покрытие",
+   "pts": 2,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "weaponmod",
+   "f": "",
+   "n": "Оптический прицел",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "weaponmod",
+   "f": "",
+   "n": "Утяжелённый ствол",
+   "pts": 4,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "weaponmod",
+   "f": "",
+   "n": "Расширенный магазин",
+   "pts": 3,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "weaponmod",
+   "f": "",
+   "n": "Глушитель",
+   "pts": 2,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "weaponmod",
+   "f": "",
+   "n": "Охлаждающий кожух",
+   "pts": 4,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "weaponmod",
+   "f": "",
+   "n": "Перегрузка конденсаторов",
+   "pts": 6,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "weaponmod",
+   "f": "",
+   "n": "Стабилизатор отдачи",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "weaponmod",
+   "f": "",
+   "n": "Штык-нож",
+   "pts": 1,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "weaponmod",
+   "f": "",
+   "n": "Умный линк",
+   "pts": 7,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suitmod",
+   "f": "",
+   "n": "Усиленные сервоприводы",
+   "pts": 8,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suitmod",
+   "f": "",
+   "n": "Целевой сопроцессор",
+   "pts": 12,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suitmod",
+   "f": "",
+   "n": "Дополнительный реактор",
+   "pts": 6,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suitmod",
+   "f": "",
+   "n": "Прыжковые двигатели",
+   "pts": 10,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suitmod",
+   "f": "",
+   "n": "Генератор щита",
+   "pts": 12,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suitmod",
+   "f": "",
+   "n": "Боевой ИИ",
+   "pts": 15,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suitmod",
+   "f": "",
+   "n": "Система авторемонта",
+   "pts": 9,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suitmod",
+   "f": "",
+   "n": "Стелс-генератор",
+   "pts": 11,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suitmod",
+   "f": "",
+   "n": "Дополнительный подвес",
+   "pts": 8,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 1
+  },
+  {
+   "t": "item",
+   "k": "armormod",
+   "f": "",
+   "n": "Усиленная пластина костюма",
+   "pts": 5,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 0
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Адептус Астартес",
+   "n": "Силовая броня Астартес",
+   "pts": 25,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Адептус Астартес",
+   "n": "Артифисерская броня",
+   "pts": 40,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Адептус Астартес",
+   "n": "Броня Фобос",
+   "pts": 20,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Адептус Астартес",
+   "n": "Броня Гравис",
+   "pts": 35,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Адептус Астартес",
+   "n": "Терминаторская броня",
+   "pts": 45,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Адептус Астартес",
+   "n": "Броня Катафрактий",
+   "pts": 50,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Адептус Астартес",
+   "n": "Броня Тартарос",
+   "pts": 48,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Тау",
+   "n": "Кризис-костюм XV8",
+   "pts": 60,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Тау",
+   "n": "Кризис-командир XV8-02",
+   "pts": 80,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Тау",
+   "n": "Стелс-костюм XV25",
+   "pts": 35,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Тау",
+   "n": "Броадсайд XV88",
+   "pts": 90,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Тау",
+   "n": "Риптайда XV104",
+   "pts": 140,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Тау",
+   "n": "Госткиль XV95",
+   "pts": 110,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Адептус Астартес",
+   "n": "Центурион",
+   "pts": 70,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Адептус Астартес",
+   "n": "Дредноут Кастаферум",
+   "pts": 120,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 7
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Механикус",
+   "n": "Кастеллан-робот",
+   "pts": 100,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  },
+  {
+   "t": "item",
+   "k": "suit",
+   "f": "Механикус",
+   "n": "Экзоскелет сервитора",
+   "pts": 20,
+   "two": false,
+   "grip": "",
+   "limb": "",
+   "slots": 6
+  }
+ ],
+ "dolls": [
+  {
+   "id": "doll-humanoid",
+   "name": "Гуманоид",
+   "kind": "body",
+   "zones": 8
+  },
+  {
+   "id": "doll-cyber",
+   "name": "Кибернетика",
+   "kind": "cyber",
+   "zones": 3
+  },
+  {
+   "id": "doll-gear",
+   "name": "Снаряжение",
+   "kind": "gear",
+   "zones": 2
+  },
+  {
+   "id": "doll-suit",
+   "name": "Костюм",
+   "kind": "suit",
+   "zones": 2
+  },
+  {
+   "id": "doll-astartes",
+   "name": "Тело астартес",
+   "kind": "body",
+   "zones": 9
+  },
+  {
+   "id": "doll-pilot",
+   "name": "Интерфейс пилота",
+   "kind": "body",
+   "zones": 7
+  },
+  {
+   "id": "doll-cyber-heavy",
+   "name": "Тяжёлая кибернетика",
+   "kind": "cyber",
+   "zones": 4
+  },
+  {
+   "id": "doll-belt",
+   "name": "Пояс и подсумки",
+   "kind": "gear",
+   "zones": 2
+  },
+  {
+   "id": "doll-backpack",
+   "name": "Ранец и питание",
+   "kind": "gear",
+   "zones": 3
+  },
+  {
+   "id": "doll-hardpoints",
+   "name": "Оружейные подвесы",
+   "kind": "gear",
+   "zones": 3
+  },
+  {
+   "id": "doll-orK",
+   "name": "Тело орка",
+   "kind": "body",
+   "zones": 9
+  },
+  {
+   "id": "doll-eldar",
+   "name": "Тело эльдара",
+   "kind": "body",
+   "zones": 9
+  },
+  {
+   "id": "doll-necron",
+   "name": "Некрон-шасси",
+   "kind": "body",
+   "zones": 9
+  },
+  {
+   "id": "doll-tyranid",
+   "name": "Тиранид-биоформа",
+   "kind": "body",
+   "zones": 7
+  },
+  {
+   "id": "doll-servitor",
+   "name": "Сервитор-шасси",
+   "kind": "body",
+   "zones": 4
+  },
+  {
+   "id": "doll-suit-7avzm69l",
+   "name": "Костюм: Силовая броня Астартес",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-tk60bn17",
+   "name": "Костюм: Артифисерская броня",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-9tsy29ju",
+   "name": "Костюм: Броня Фобос",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-gcfp1vdm",
+   "name": "Костюм: Броня Гравис",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-q3fwgpjn",
+   "name": "Костюм: Терминаторская броня",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-45xlzpng",
+   "name": "Костюм: Броня Катафрактий",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-3wahq4ua",
+   "name": "Костюм: Броня Тартарос",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-4aq1a0mo",
+   "name": "Костюм: Кризис-костюм XV8",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-q3bq2tds",
+   "name": "Костюм: Кризис-командир XV8-02",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-22nhsfth",
+   "name": "Костюм: Стелс-костюм XV25",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-hxl2n0dv",
+   "name": "Костюм: Броадсайд XV88",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-3fwpvc79",
+   "name": "Костюм: Риптайда XV104",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-te13377c",
+   "name": "Костюм: Госткиль XV95",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-grpkyesh",
+   "name": "Костюм: Центурион",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-ufvovwp2",
+   "name": "Костюм: Дредноут Кастаферум",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-uhj1nwbf",
+   "name": "Костюм: Кастеллан-робот",
+   "kind": "suit",
+   "zones": 1
+  },
+  {
+   "id": "doll-suit-11ob3wo4",
+   "name": "Костюм: Экзоскелет сервитора",
+   "kind": "suit",
+   "zones": 1
+  }
+ ],
+ "keywords": [
+  "Feel No Pain",
+  "Sustained Hits",
+  "Lethal Hits",
+  "Devastating Wounds",
+  "Twin-linked",
+  "Rapid Fire",
+  "Blast",
+  "Torrent",
+  "Hazardous",
+  "Anti-X",
+  "Пробитие",
+  "Точное",
+  "Неточное",
+  "Пехота",
+  "Персонаж",
+  "Капитан",
+  "Механикус",
+  "Кибернетика",
+  "Кибер-конечность",
+  "Серво-упряжь",
+  "Стабилизированный хват",
+  "Инвуль",
+  "Громоздкий",
+  "Терминатор",
+  "Прыжковый ранец",
+  "Полёт",
+  "Глубокий удар",
+  "Инфильтрация",
+  "Разведчики",
+  "Псайкер",
+  "Лидер",
+  "Телохранитель",
+  "Тяжёлое",
+  "Штурмовое",
+  "Пистолет",
+  "Дредноут",
+  "Боевой костюм",
+  "Рой",
+  "Техника"
+ ]
+}

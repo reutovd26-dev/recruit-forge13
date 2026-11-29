@@ -1,0 +1,515 @@
+[
+  {
+    "size": "1920x1080",
+    "setup": {
+      "dolls": 32,
+      "slots": 9,
+      "objects": 133
+    },
+    "picker": {
+      "viewport": {
+        "vw": 1920,
+        "vh": 1080
+      },
+      "win": {
+        "top": 70,
+        "bottom": 725,
+        "left": 60,
+        "right": 1040,
+        "h": 655,
+        "w": 980
+      },
+      "body": {
+        "top": 105,
+        "bottom": 724,
+        "left": 61,
+        "right": 1039,
+        "h": 620,
+        "w": 978
+      },
+      "list": {
+        "top": 350,
+        "bottom": 712,
+        "left": 73,
+        "right": 544,
+        "h": 362,
+        "w": 471
+      },
+      "preview": {
+        "top": 350,
+        "bottom": 712,
+        "left": 556,
+        "right": 1027,
+        "h": 362,
+        "w": 471
+      },
+      "button": {
+        "top": 670,
+        "bottom": 693,
+        "left": 567,
+        "right": 699,
+        "h": 23,
+        "w": 132
+      },
+      "winOverflowBottom": -355,
+      "winScrollable": false,
+      "listScrollable": false,
+      "listClientH": 362,
+      "listScrollH": 362,
+      "buttonVisibleInViewport": true,
+      "buttonReachableInsideWin": true,
+      "rows": 39,
+      "groups": 3,
+      "groupsOpen": 1,
+      "scrollTest": {
+        "before": 0,
+        "after": 0,
+        "maxAfter": 0,
+        "scrollableAfterOpen": false,
+        "scrollH": 626,
+        "clientH": 626,
+        "buttonBottom": 693,
+        "viewportH": 1080,
+        "buttonInViewport": true
+      }
+    },
+    "layout": {
+      "overflowX": false,
+      "mainScrollW": 1920,
+      "mainClientW": 1920,
+      "offenders": [],
+      "tinyText": 75
+    },
+    "tests": {
+      "pass": 38,
+      "total": 38,
+      "fails": []
+    },
+    "pageErrors": []
+  },
+  {
+    "size": "1366x768",
+    "setup": {
+      "dolls": 32,
+      "slots": 9,
+      "objects": 133
+    },
+    "picker": {
+      "viewport": {
+        "vw": 1366,
+        "vh": 768
+      },
+      "win": {
+        "top": 70,
+        "bottom": 725,
+        "left": 60,
+        "right": 1040,
+        "h": 655,
+        "w": 980
+      },
+      "body": {
+        "top": 105,
+        "bottom": 724,
+        "left": 61,
+        "right": 1039,
+        "h": 620,
+        "w": 978
+      },
+      "list": {
+        "top": 350,
+        "bottom": 712,
+        "left": 73,
+        "right": 544,
+        "h": 362,
+        "w": 471
+      },
+      "preview": {
+        "top": 350,
+        "bottom": 712,
+        "left": 556,
+        "right": 1027,
+        "h": 362,
+        "w": 471
+      },
+      "button": {
+        "top": 670,
+        "bottom": 693,
+        "left": 567,
+        "right": 699,
+        "h": 23,
+        "w": 132
+      },
+      "winOverflowBottom": -43,
+      "winScrollable": false,
+      "listScrollable": false,
+      "listClientH": 362,
+      "listScrollH": 362,
+      "buttonVisibleInViewport": true,
+      "buttonReachableInsideWin": true,
+      "rows": 39,
+      "groups": 3,
+      "groupsOpen": 1,
+      "scrollTest": {
+        "before": 0,
+        "after": 0,
+        "maxAfter": 0,
+        "scrollableAfterOpen": false,
+        "scrollH": 445,
+        "clientH": 445,
+        "buttonBottom": 693,
+        "viewportH": 768,
+        "buttonInViewport": true
+      }
+    },
+    "layout": {
+      "overflowX": false,
+      "mainScrollW": 1366,
+      "mainClientW": 1366,
+      "offenders": [],
+      "tinyText": 75
+    },
+    "tests": {
+      "pass": 38,
+      "total": 38,
+      "fails": []
+    },
+    "pageErrors": []
+  },
+  {
+    "size": "1024x768",
+    "setup": {
+      "dolls": 32,
+      "slots": 9,
+      "objects": 133
+    },
+    "picker": {
+      "viewport": {
+        "vw": 1024,
+        "vh": 768
+      },
+      "win": {
+        "top": 70,
+        "bottom": 725,
+        "left": 36,
+        "right": 1016,
+        "h": 655,
+        "w": 980
+      },
+      "body": {
+        "top": 105,
+        "bottom": 724,
+        "left": 37,
+        "right": 1015,
+        "h": 620,
+        "w": 978
+      },
+      "list": {
+        "top": 350,
+        "bottom": 712,
+        "left": 49,
+        "right": 520,
+        "h": 362,
+        "w": 471
+      },
+      "preview": {
+        "top": 350,
+        "bottom": 712,
+        "left": 532,
+        "right": 1003,
+        "h": 362,
+        "w": 471
+      },
+      "button": {
+        "top": 670,
+        "bottom": 693,
+        "left": 543,
+        "right": 675,
+        "h": 23,
+        "w": 132
+      },
+      "winOverflowBottom": -43,
+      "winScrollable": false,
+      "listScrollable": false,
+      "listClientH": 362,
+      "listScrollH": 362,
+      "buttonVisibleInViewport": true,
+      "buttonReachableInsideWin": true,
+      "rows": 39,
+      "groups": 3,
+      "groupsOpen": 1,
+      "scrollTest": {
+        "before": 0,
+        "after": 0,
+        "maxAfter": 0,
+        "scrollableAfterOpen": false,
+        "scrollH": 445,
+        "clientH": 445,
+        "buttonBottom": 693,
+        "viewportH": 768,
+        "buttonInViewport": true
+      }
+    },
+    "layout": {
+      "overflowX": false,
+      "mainScrollW": 1024,
+      "mainClientW": 1024,
+      "offenders": [],
+      "tinyText": 75
+    },
+    "tests": {
+      "pass": 38,
+      "total": 38,
+      "fails": []
+    },
+    "pageErrors": []
+  },
+  {
+    "size": "768x900",
+    "setup": {
+      "dolls": 32,
+      "slots": 9,
+      "objects": 133
+    },
+    "picker": {
+      "viewport": {
+        "vw": 768,
+        "vh": 900
+      },
+      "win": {
+        "top": 70,
+        "bottom": 725,
+        "left": 16,
+        "right": 760,
+        "h": 655,
+        "w": 744
+      },
+      "body": {
+        "top": 105,
+        "bottom": 724,
+        "left": 17,
+        "right": 759,
+        "h": 620,
+        "w": 742
+      },
+      "list": {
+        "top": 350,
+        "bottom": 712,
+        "left": 29,
+        "right": 382,
+        "h": 362,
+        "w": 353
+      },
+      "preview": {
+        "top": 350,
+        "bottom": 712,
+        "left": 394,
+        "right": 747,
+        "h": 362,
+        "w": 353
+      },
+      "button": {
+        "top": 670,
+        "bottom": 693,
+        "left": 405,
+        "right": 537,
+        "h": 23,
+        "w": 132
+      },
+      "winOverflowBottom": -175,
+      "winScrollable": false,
+      "listScrollable": false,
+      "listClientH": 362,
+      "listScrollH": 362,
+      "buttonVisibleInViewport": true,
+      "buttonReachableInsideWin": true,
+      "rows": 39,
+      "groups": 3,
+      "groupsOpen": 1,
+      "scrollTest": {
+        "before": 0,
+        "after": 0,
+        "maxAfter": 0,
+        "scrollableAfterOpen": false,
+        "scrollH": 522,
+        "clientH": 522,
+        "buttonBottom": 693,
+        "viewportH": 900,
+        "buttonInViewport": true
+      }
+    },
+    "layout": {
+      "overflowX": false,
+      "mainScrollW": 768,
+      "mainClientW": 768,
+      "offenders": [],
+      "tinyText": 75
+    },
+    "tests": {
+      "pass": 38,
+      "total": 38,
+      "fails": []
+    },
+    "pageErrors": []
+  },
+  {
+    "size": "390x844",
+    "setup": {
+      "dolls": 32,
+      "slots": 9,
+      "objects": 133
+    },
+    "picker": {
+      "viewport": {
+        "vw": 390,
+        "vh": 844
+      },
+      "win": {
+        "top": 70,
+        "bottom": 898,
+        "left": 8,
+        "right": 382,
+        "h": 828,
+        "w": 374
+      },
+      "body": {
+        "top": 105,
+        "bottom": 897,
+        "left": 9,
+        "right": 381,
+        "h": 792,
+        "w": 372
+      },
+      "list": {
+        "top": 463,
+        "bottom": 757,
+        "left": 21,
+        "right": 369,
+        "h": 294,
+        "w": 348
+      },
+      "preview": {
+        "top": 769,
+        "bottom": 1131,
+        "left": 21,
+        "right": 369,
+        "h": 362,
+        "w": 348
+      },
+      "button": {
+        "top": 1089,
+        "bottom": 1112,
+        "left": 32,
+        "right": 164,
+        "h": 23,
+        "w": 132
+      },
+      "winOverflowBottom": 54,
+      "winScrollable": true,
+      "listScrollable": false,
+      "listClientH": 294,
+      "listScrollH": 294,
+      "buttonVisibleInViewport": false,
+      "buttonReachableInsideWin": false,
+      "rows": 39,
+      "groups": 3,
+      "groupsOpen": 1,
+      "scrollTest": {
+        "before": 0,
+        "after": 0,
+        "maxAfter": 0,
+        "scrollableAfterOpen": false,
+        "scrollH": 354,
+        "clientH": 354,
+        "buttonBottom": 1173,
+        "viewportH": 844,
+        "buttonInViewport": false
+      }
+    },
+    "layout": {
+      "overflowX": false,
+      "mainScrollW": 390,
+      "mainClientW": 390,
+      "offenders": [
+        {
+          "cls": "sm ",
+          "tag": "BUTTON",
+          "right": 464,
+          "left": 355
+        },
+        {
+          "cls": "armor-table",
+          "tag": "TABLE",
+          "right": 498,
+          "left": 38
+        },
+        {
+          "cls": "",
+          "tag": "THEAD",
+          "right": 498,
+          "left": 38
+        },
+        {
+          "cls": "",
+          "tag": "TR",
+          "right": 498,
+          "left": 38
+        },
+        {
+          "cls": "",
+          "tag": "TH",
+          "right": 498,
+          "left": 235
+        },
+        {
+          "cls": "",
+          "tag": "TBODY",
+          "right": 498,
+          "left": 38
+        },
+        {
+          "cls": "",
+          "tag": "TR",
+          "right": 498,
+          "left": 38
+        },
+        {
+          "cls": "mut",
+          "tag": "TD",
+          "right": 498,
+          "left": 235
+        },
+        {
+          "cls": "",
+          "tag": "TR",
+          "right": 498,
+          "left": 38
+        },
+        {
+          "cls": "mut",
+          "tag": "TD",
+          "right": 498,
+          "left": 235
+        },
+        {
+          "cls": "",
+          "tag": "TR",
+          "right": 498,
+          "left": 38
+        },
+        {
+          "cls": "mut",
+          "tag": "TD",
+          "right": 498,
+          "left": 235
+        }
+      ],
+      "tinyText": 75
+    },
+    "tests": {
+      "pass": 38,
+      "total": 38,
+      "fails": []
+    },
+    "pageErrors": []
+  }
+]

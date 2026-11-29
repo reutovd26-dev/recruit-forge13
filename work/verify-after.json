@@ -1,0 +1,274 @@
+[
+ {
+  "size": "1920x1080",
+  "setup": {
+   "chars": 5,
+   "objects": 133,
+   "slots": 9
+  },
+  "picker": {
+   "rows": 39,
+   "list": {
+    "clientH": 689,
+    "scrollH": 1973,
+    "scrollTop": 1284,
+    "scrollable": true,
+    "reachedBottom": true
+   },
+   "lastRowReachable": true,
+   "win": {
+    "top": 70,
+    "bottom": 1072,
+    "left": 60,
+    "right": 1040
+   },
+   "winInsideViewport": true,
+   "button": {
+    "bottom": 1046,
+    "top": 1023
+   },
+   "buttonVisible": true,
+   "previewScrollable": false,
+   "viewport": {
+    "w": 1920,
+    "h": 1080
+   }
+  },
+  "install": {
+   "picked": "Штурмовая пушка 2H · рука + серво",
+   "equipped": "Штурмовая пушка",
+   "ok": true
+  },
+  "layout": {
+   "overflowX": false,
+   "offenders": [],
+   "tinyText": [],
+   "clipped": []
+  },
+  "tests": {
+   "pass": 38,
+   "total": 38,
+   "fails": []
+  },
+  "pageErrors": []
+ },
+ {
+  "size": "1366x768",
+  "setup": {
+   "chars": 5,
+   "objects": 133,
+   "slots": 9
+  },
+  "picker": {
+   "rows": 39,
+   "list": {
+    "clientH": 377,
+    "scrollH": 1973,
+    "scrollTop": 1596,
+    "scrollable": true,
+    "reachedBottom": true
+   },
+   "lastRowReachable": true,
+   "win": {
+    "top": 70,
+    "bottom": 760,
+    "left": 60,
+    "right": 1040
+   },
+   "winInsideViewport": true,
+   "button": {
+    "bottom": 734,
+    "top": 711
+   },
+   "buttonVisible": true,
+   "previewScrollable": false,
+   "viewport": {
+    "w": 1366,
+    "h": 768
+   }
+  },
+  "install": {
+   "picked": "Штурмовая пушка 2H · рука + серво",
+   "equipped": "Штурмовая пушка",
+   "ok": true
+  },
+  "layout": {
+   "overflowX": false,
+   "offenders": [],
+   "tinyText": [],
+   "clipped": []
+  },
+  "tests": {
+   "pass": 38,
+   "total": 38,
+   "fails": []
+  },
+  "pageErrors": []
+ },
+ {
+  "size": "1024x768",
+  "setup": {
+   "chars": 5,
+   "objects": 133,
+   "slots": 9
+  },
+  "picker": {
+   "rows": 39,
+   "list": {
+    "clientH": 377,
+    "scrollH": 1973,
+    "scrollTop": 1596,
+    "scrollable": true,
+    "reachedBottom": true
+   },
+   "lastRowReachable": true,
+   "win": {
+    "top": 70,
+    "bottom": 760,
+    "left": 36,
+    "right": 1016
+   },
+   "winInsideViewport": true,
+   "button": {
+    "bottom": 734,
+    "top": 711
+   },
+   "buttonVisible": true,
+   "previewScrollable": false,
+   "viewport": {
+    "w": 1024,
+    "h": 768
+   }
+  },
+  "install": {
+   "picked": "Штурмовая пушка 2H · рука + серво",
+   "equipped": "Штурмовая пушка",
+   "ok": true
+  },
+  "layout": {
+   "overflowX": false,
+   "offenders": [],
+   "tinyText": [],
+   "clipped": []
+  },
+  "tests": {
+   "pass": 38,
+   "total": 38,
+   "fails": []
+  },
+  "pageErrors": []
+ },
+ {
+  "size": "768x900",
+  "setup": {
+   "chars": 5,
+   "objects": 133,
+   "slots": 9
+  },
+  "picker": {
+   "rows": 39,
+   "list": {
+    "clientH": 509,
+    "scrollH": 2305,
+    "scrollTop": 1796,
+    "scrollable": true,
+    "reachedBottom": true
+   },
+   "lastRowReachable": true,
+   "win": {
+    "top": 70,
+    "bottom": 892,
+    "left": 16,
+    "right": 760
+   },
+   "winInsideViewport": true,
+   "button": {
+    "bottom": 866,
+    "top": 843
+   },
+   "buttonVisible": true,
+   "previewScrollable": false,
+   "viewport": {
+    "w": 768,
+    "h": 900
+   }
+  },
+  "install": {
+   "picked": "Штурмовая пушка 2H · рука + серво",
+   "equipped": "Штурмовая пушка",
+   "ok": true
+  },
+  "layout": {
+   "overflowX": false,
+   "offenders": [],
+   "tinyText": [],
+   "clipped": []
+  },
+  "tests": {
+   "pass": 38,
+   "total": 38,
+   "fails": []
+  },
+  "pageErrors": []
+ },
+ {
+  "size": "390x844",
+  "setup": {
+   "chars": 5,
+   "objects": 133,
+   "slots": 9
+  },
+  "picker": {
+   "rows": 39,
+   "list": {
+    "clientH": 2412,
+    "scrollH": 2412,
+    "scrollTop": 0,
+    "scrollable": false,
+    "reachedBottom": false
+   },
+   "lastRowReachable": true,
+   "win": {
+    "top": 70,
+    "bottom": 836,
+    "left": 8,
+    "right": 382
+   },
+   "winInsideViewport": true,
+   "button": {
+    "bottom": 2928,
+    "top": 2905
+   },
+   "buttonVisible": false,
+   "previewScrollable": false,
+   "viewport": {
+    "w": 390,
+    "h": 844
+   }
+  },
+  "install": {
+   "picked": "Штурмовая пушка 2H · рука + серво",
+   "equipped": "Штурмовая пушка",
+   "ok": true
+  },
+  "layout": {
+   "overflowX": false,
+   "offenders": [
+    {
+     "tag": "BUTTON",
+     "cls": "sm ",
+     "right": 464,
+     "left": 355
+    }
+   ],
+   "tinyText": [],
+   "clipped": []
+  },
+  "tests": {
+   "pass": 38,
+   "total": 38,
+   "fails": []
+  },
+  "pageErrors": []
+ }
+]
